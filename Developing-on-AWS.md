@@ -6,12 +6,12 @@ This course teaches you how to:
 
 * Set up the AWS SDK and developer credentials for Java, C#/.Net, Python, and JavaScript.
 * Use the AWS SDK to interact with AWS services and develop solutions.
-* Use Amazon Simple Storage Service (Amazon S3) and Amazon DynamoDB as data stores.
-* Integrate applications and data by using Amazon Kinesis, AWS Lambda, Amazon Simple Queue Service (Amazon SQS), Amazon Simple Notification Service (Amazon SNS), and Amazon Simple Workflow Service (Amazon SWF).
-* Use AWS Identity and Access Management (IAM) for service authentication.
-* Use Web Identity Framework and Amazon Cognito for user authentication.
-* Use Amazon ElastiCache and Amazon CloudFront to improve application scalability.
-* Deploy applications by using AWS Elastic Beanstalk and AWS CloudFormation.
+* Use **Amazon Simple Storage Service (Amazon S3)** and **Amazon DynamoDB** as data stores.
+* Integrate applications and data by using **Amazon Kinesis**, **AWS Lambda**, **Amazon Simple Queue Service (Amazon SQS)**, **Amazon Simple Notification Service (Amazon SNS)**, and **Amazon Simple Workflow Service (Amazon SWF)**.
+* Use **AWS Identity** and **Access Management (IAM)** for service authentication.
+* Use **Web Identity Framework** and **Amazon Cognito** for user authentication.
+* Use **Amazon ElastiCache** and **Amazon CloudFront** to improve application scalability.
+* Deploy applications by using **AWS Elastic Beanstalk** and **AWS CloudFormation**.
 
 ## Intended Audience
 This course is intended for:
@@ -21,7 +21,7 @@ This course is intended for:
 ## Prerequisites
 We recommend that attendees of this course have:
 
-* Familiarity with AWS services
+* **Familiarity with AWS services**
 * A working knowledge of Java, C#/.Net, or Python
 
 ## Delivery Method
