@@ -4,3 +4,12 @@
 |Advanced|4|4|
 |Premier|20|8|
 
+* Certified Cloud Practioner
+* Developer Associate
+* Solutions Architect Associate
+* Sysops Administrator Associate
+* Security Speciality
+* Big Data Speciality
+* Advanced Networking Speciality
+* Devops Pro
+* Solution Architect Professional
