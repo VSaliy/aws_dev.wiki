@@ -58,3 +58,6 @@ Available SDK's:
 * 2015 WAS breaks out its revenue: $6 Billion USD per annum and growing close to 90% year on year
 * 2016 Run rate of $13 billion USD
 * 2017 AWS re:invent releases a host of Artificial Intelligent Service as well as Virtual Reality services
+
+# The AWS Platform
+![The AWS Platform](aws_dev/The AWS Platform.png)
