@@ -1,4 +1,5 @@
 ![The AWS Platform](aws_dev/The_AWS_Platform.png)
+![The AWS Platform](The_AWS_Platform.png)
 ## AWS Global Infrastructure:
 * Compute
 * Storage
