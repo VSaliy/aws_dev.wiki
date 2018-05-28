@@ -13,3 +13,5 @@
 * Advanced Networking Speciality
 * Devops Pro
 * Solution Architect Professional
+
+[https://acloud.guru/aws-this-week](https://acloud.guru/aws-this-week)
