@@ -16,3 +16,27 @@
 * Solution Architect Professional
 
 [https://acloud.guru/aws-this-week](https://acloud.guru/aws-this-week)
+
+Available SDK's:
+* Android, iOS, JavaScript (Browser)
+* Java
+* .Net
+* Node.js
+* PHP
+* Python
+* Ruby
+* Go
+* C++
+
+[https://aws.amazon.com/free/](https://aws.amazon.com/free/)
+
+# The Exam Blue Print
+|Objective|Weighting|
+|---------|---------|
+|AWS Fundamentals|10%|
+|Designing and Developing|40%|
+|Deployment and Security|30%|
+|Debugging|20%|
+||100%|
+
+[https://aws.amazon.com/whitepapers/](https://aws.amazon.com/whitepapers/)
