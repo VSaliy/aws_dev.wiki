@@ -40,3 +40,5 @@ Available SDK's:
 ||100%|
 
 [https://aws.amazon.com/whitepapers/](https://aws.amazon.com/whitepapers/)
+
+[https://acloud.guru/forums/aws-certified-developer-associate/discussion/-KUdI5f2LNbi4wvK7v4I/how_to_pass_aws_certified_deve](https://acloud.guru/forums/aws-certified-developer-associate/discussion/-KUdI5f2LNbi4wvK7v4I/how_to_pass_aws_certified_deve)
