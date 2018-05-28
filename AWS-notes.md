@@ -60,4 +60,4 @@ Available SDK's:
 * 2017 AWS re:invent releases a host of Artificial Intelligent Service as well as Virtual Reality services
 
 # The AWS Platform
-![The AWS Platform](aws_dev/The_AWS_Platform.png)
+![The AWS Platform](/The_AWS_Platform.png)
