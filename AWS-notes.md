@@ -41,4 +41,6 @@ Available SDK's:
 
 [https://aws.amazon.com/whitepapers/](https://aws.amazon.com/whitepapers/)
 
-[https://acloud.guru/forums/aws-certified-developer-associate/discussion/-KUdI5f2LNbi4wvK7v4I/how_to_pass_aws_certified_deve](https://acloud.guru/forums/aws-certified-developer-associate/discussion/-KUdI5f2LNbi4wvK7v4I/how_to_pass_aws_certified_deve)
+[How to PASS AWS Certified Developer Exam](https://acloud.guru/forums/aws-certified-developer-associate/discussion/-KUdI5f2LNbi4wvK7v4I/how_to_pass_aws_certified_deve)
+
+[Amazon Alexa](https://github.com/alexa/alexa-avs-sample-app/wiki/Raspberry-Pi)
